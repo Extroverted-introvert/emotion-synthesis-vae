@@ -5,7 +5,7 @@
 ## Project Overview
 
 This project provides a hands-on journey through the world of generative modeling, starting with the fundamentals of Autoencoders (AEs) and culminating in the exploratory power of Variational Autoencoders (VAEs). Using the **FER2013 facial expression dataset**, we move from simple image reconstruction to practical applications like anomaly detection and denoising, and finally to generating novel, synthetic faces and interpreting the learned emotional landscape.
-
+![alt text](dataset.png)
 The core progression of this project is:
 1.  **Reconstruction:** Learning to compress and reconstruct facial images with a basic Autoencoder.
 2.  **Application:** Using the AE for practical tasks like anomaly detection and image denoising.
@@ -45,7 +45,7 @@ This project is structured as a series of four interconnected Jupyter notebooks.
 [**`Notebook1_Basic_Autoencoder.ipynb`**](Notebook1_Basic_Autoencoder.ipynb)
 
 This notebook introduces the fundamental concepts of autoencoders as a reconstructive generative model.
-
+![alt text](resconstruct.png)
 *   **Objectives:**
     *   Understand the architecture of an autoencoder (encoder, decoder, bottleneck).
     *   Prepare and visualize the FER2013 dataset.
@@ -57,7 +57,7 @@ This notebook introduces the fundamental concepts of autoencoders as a reconstru
 [**`Notebook2_Applications.ipynb`**](Notebook2_Applications.ipynb)
 
 This notebook uses the trained autoencoder for two practical applications, demonstrating how reconstruction error can be a powerful tool.
-
+![alt text](noisy-reconstruct.png)
 *   **Objectives:**
     *   **Anomaly Detection:** Train an AE on a subset of "known" emotions and use its reconstruction error to detect "unknown" (anomalous) emotions.
     *   **Denoising Autoencoder (DAE):** Train an AE to reconstruct clean images from inputs corrupted with Gaussian noise, forcing it to learn robust structural features.
@@ -67,7 +67,7 @@ This notebook uses the trained autoencoder for two practical applications, demon
 [**`Notebook3_Variational_Autoencoder.ipynb`**](Notebook3_Variational_Autoencoder.ipynb)
 
 This notebook makes the leap from deterministic reconstruction to probabilistic generation by introducing the Variational Autoencoder (VAE).
-
+![alt text](ae-vae-diff.png)
 *   **Objectives:**
     *   Understand the conceptual shift from a deterministic latent point (AE) to a probabilistic latent distribution (VAE).
     *   Implement the **reparameterization trick** to allow for differentiable sampling.
@@ -79,7 +79,7 @@ This notebook makes the leap from deterministic reconstruction to probabilistic 
 [**`Notebook4_VAE_Interpretation.ipynb`**](Notebook4_VAE_Interpretation.ipynb)
 
 This final notebook dives deep into the rich, structured latent space learned by the VAE to interpret what the model "understands" about emotions.
-
+![alt text](dataset.png)
 *   **Objectives:**
     *   Visualize the VAE's latent space and observe how it clusters different emotions.
     *   Perform **latent space interpolation** to create smooth "morphing" transitions between different facial expressions (e.g., Happy → Fear).
